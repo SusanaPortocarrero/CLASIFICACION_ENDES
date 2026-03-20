@@ -162,7 +162,7 @@ with st.form("formulario"):
         talla = st.number_input("**Talla (m)**", min_value=0.0, value=talla)
 
         frutas = st.number_input(
-            "**Porciones de frutas diarias**",
+            "**Porciones de frutas y verduras semanal**",
             min_value=0,
             value=frutas
         )
